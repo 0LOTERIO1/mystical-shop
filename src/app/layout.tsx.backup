@@ -1,0 +1,26 @@
+import type { Metadata } from 'next'
+import { Inter, Cinzel } from 'next/font/google'
+import './globals.css'
+
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
+const cinzel = Cinzel({ subsets: ['latin'], variable: '--font-cinzel' })
+
+export const metadata: Metadata = {
+    title: 'Mystical Shop - Produtos Esotéricos',
+    description: 'Loja especializada em tarô, incensos e produtos místicos. Encontre os melhores produtos esotéricos com qualidade e autenticidade.',
+    keywords: 'tarô, incenso, produtos esotéricos, místico, espiritualidade',
+}
+
+export default function RootLayout({
+    children,
+}: {
+    children: React.ReactNode
+}) {
+    return (
+        <html lang="pt-BR">
+            <body className={`${inter.variable} ${cinzel.variable} font-sans`}>
+                {children}
+            </body>
+        </html>
+    )
+}
